@@ -54,3 +54,14 @@ Per-language pages (switcher on each page):
 | Français | …/fr/privacy.html | …/fr/support.html | …/fr/terms.html |
 
 Source: `apps/photoident/store/legal/{en,fr}/` in monoPR.
+
+## Market Listem
+
+Per-language pages (switcher on each page):
+
+| Lang | Privacy | Support |
+|------|---------|---------|
+| Türkçe | https://kmrlune.github.io/kmrlune-legal/market-listem/tr/privacy.html | …/tr/support.html |
+| English | https://kmrlune.github.io/kmrlune-legal/market-listem/en/privacy.html | …/en/support.html |
+
+Source: `apps/market-listem/store/legal/{tr,en}/` in monoPR.
